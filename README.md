@@ -4,11 +4,7 @@
 
 
 
-Ce dépôt regroupe l'ensemble des ressources graphiques et sonores utilisées dans le livre :
-
-
-
-**Créer un Shoot'Em Up complet avec Python et Pygame**
+Ce dépôt regroupe l'ensemble des ressources graphiques et sonores utilisées dans le livre.
 
 
 
@@ -90,9 +86,11 @@ Pour toute remarque, suggestion ou pour partager votre propre version du shoot'e
 
 
 
-contact@votredomaine.fr
+christophe.gamedev@gmail.com
 
 
 
-Bon développement et bon voyage parmi les étoiles !🚀
+Bon développement et bon voyage parmi les étoiles !
+
+
 
