@@ -1,6 +1,6 @@
 ### Assets officiels du livre
 
-#### Créer un Shoot'Em Up complet avec Python et Pygame
+#### Créer votre shoot'em up avec Python et Pygame
 
 
 
@@ -91,6 +91,4 @@ christophe.gamedev@gmail.com
 
 
 Bon développement et bon voyage parmi les étoiles !
-
-
 
